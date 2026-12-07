@@ -29,6 +29,7 @@ A non-exhaustive, alphabetical list of organizations offering solutions natively
 * [Meta Analysis](https://www.meta-analysis.fr/en/home/) - Governance repository & Data Catalog, supports ODCS via a [flexible metamodel and open API](https://www.meta-analysis.fr/en/article-en/open-data-contract-standard-adoption/).
 * [Open Data Contract Standard (Python)](https://pypi.org/project/open-data-contract-standard/) - Python package to read and write YAML files using the Open Data Contract Standard.
 * [Open Data Contract Standard (Excel Template)](https://github.com/datacontract/open-data-contract-standard-excel-template) - Excel Template for the Open Data Contract Standard.
+* [OpenDQV Cloud](https://opendqv.com) - Managed write-time validation: checks each record against a data contract before it is written, with observation mode before enforcement and a hash-chained audit trail. Imports and exports ODCS v3.2.0. Built on the open-source [OpenDQV Core](https://github.com/OpenDQV/OpenDQV) (MIT).
 * [vowl](https://github.com/govtech-data-practice/vowl) - Python validation engine for ODCS data contracts with auto-generated checks, server-side SQL execution via Ibis, and cross-database validation.
 * [Witboost](https://witboost.com) - Support ODCS as a data contract definition through [open source template](https://github.com/agile-lab-dev/witboost-bitol-data-contract-template).
 
