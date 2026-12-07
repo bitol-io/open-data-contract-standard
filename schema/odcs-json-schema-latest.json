@@ -3496,7 +3496,8 @@
         "type": {
           "type": "string",
           "description": "The type of relationship. Defaults to 'foreignKey'.",
-          "default": "foreignKey"
+          "default": "foreignKey",
+          "enum": ["foreignKey"]
         },
         "from": {
           "oneOf": [
