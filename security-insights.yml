@@ -1,0 +1,110 @@
+# Copyright 2026 The Bitol Contributors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Security Insights metadata for open-data-contract-standard, read by LFX Insights to assess the
+# project against the OpenSSF OSPS Baseline.
+header:
+  schema-version: 2.2.0
+  last-updated: '2026-12-09'
+  last-reviewed: '2026-12-09'
+  url: https://raw.githubusercontent.com/bitol-io/open-data-contract-standard/dev/security-insights.yml
+  comment: |
+    Security Insights metadata for the Bitol open standards project. This file
+    covers the whole project and this repository. Maintained by the Bitol
+    Technical Steering Committee.
+
+project:
+  name: Bitol
+  homepage: https://bitol.io
+  steward:
+    uri: https://lfai.foundation
+    comment: |
+      Bitol is a project of the LF AI & Data Foundation.
+  administrators:
+    - name: Bitol Technical Steering Committee
+      affiliation: LF AI & Data Foundation
+      social: https://bitol.io/tsc
+      primary: true
+  documentation:
+    detailed-guide: https://bitol-io.github.io/open-data-contract-standard/latest/
+    quickstart-guide: https://bitol-io.github.io/open-data-contract-standard/latest/
+    code-of-conduct: https://github.com/bitol-io/.github/blob/main/CODE_OF_CONDUCT.md
+    support-policy: https://github.com/bitol-io/.github/blob/main/SECURITY.md
+  repositories:
+    - name: .github
+      url: https://github.com/bitol-io/.github
+      comment: |
+        Organisation-level community health files for the Bitol project.
+    - name: artwork
+      url: https://github.com/bitol-io/artwork
+      comment: |
+        Project logos and visual identity assets.
+    - name: definitions
+      url: https://github.com/bitol-io/definitions
+      comment: |
+        Working definitions shared across the Bitol standards.
+    - name: tsc
+      url: https://github.com/bitol-io/tsc
+      comment: |
+        Technical Steering Committee: governance, RFCs and meeting records.
+    - name: open-data-contract-standard
+      url: https://github.com/bitol-io/open-data-contract-standard
+      comment: |
+        The Open Data Contract Standard (ODCS), JSON Schema and specification.
+    - name: open-data-product-standard
+      url: https://github.com/bitol-io/open-data-product-standard
+      comment: |
+        The Open Data Product Standard (ODPS), JSON Schema and specification.
+    - name: open-maturity-model-standard
+      url: https://github.com/bitol-io/open-maturity-model-standard
+      comment: |
+        The Open Maturity Model Standard (OMMS), JSON Schema and specification.
+    - name: open-observability-results-standard
+      url: https://github.com/bitol-io/open-observability-results-standard
+      comment: |
+        The Open Observability Results Standard (OORS), JSON Schema and specification.
+  vulnerability-reporting:
+    reports-accepted: true
+    bug-bounty-available: false
+    policy: https://github.com/bitol-io/.github/blob/main/SECURITY.md
+    contact:
+      name: Bitol Technical Steering Committee
+      social: https://bitol.io/tsc
+      primary: true
+    comment: |
+      Report vulnerabilities privately through GitHub Security Advisories on the
+      affected repository. Do not open a public issue for an unfixed
+      vulnerability. See SECURITY.md for the full process and expected
+      response times.
+
+repository:
+  url: https://github.com/bitol-io/open-data-contract-standard
+  status: active
+  accepts-change-request: true
+  accepts-automated-change-request: true
+  core-team:
+    - name: Bitol Technical Steering Committee
+      affiliation: LF AI & Data Foundation
+      social: https://bitol.io/tsc
+      primary: true
+  documentation:
+    contributing-guide: https://github.com/bitol-io/tsc/blob/main/CONTRIBUTING.md
+    security-policy: https://github.com/bitol-io/.github/blob/main/SECURITY.md
+    governance: https://github.com/bitol-io/open-data-contract-standard
+  license:
+    url: https://github.com/bitol-io/open-data-contract-standard/blob/dev/LICENSE
+    expression: Apache-2.0
+  release:
+    changelog: https://github.com/bitol-io/open-data-contract-standard/blob/dev/CHANGELOG.md
+    distribution-points:
+      - uri: https://github.com/bitol-io/open-data-contract-standard/releases
+        comment: GitHub Releases, tagged with the standard version
+      - uri: https://raw.githubusercontent.com/bitol-io/open-data-contract-standard/dev/schema/odcs-json-schema-latest.json
+        comment: Published JSON Schema, always the current release
+  security:
+    assessments:
+      self:
+        comment: |
+          Maintained by the Bitol TSC alongside the standards themselves. The
+          project follows the OpenSSF OSPS Baseline and the LF AI & Data
+          Foundation security policy.
