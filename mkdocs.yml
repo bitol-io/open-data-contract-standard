@@ -12,6 +12,9 @@ plugins:
   - social
   - awesome-pages
 
+hooks:
+  - hooks/llms_hook.py
+
 theme:
   name: material
   logo: img/Bitol_Logo_icon_color.svg
