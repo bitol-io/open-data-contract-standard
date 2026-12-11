@@ -7,6 +7,7 @@ Vendors who natively support ODCS (Open Data Contract Standard).
 A non-exhaustive, alphabetical list of organizations offering solutions natively compatible with ODCS, such as data catalogs, data quality platforms, security tools, and more.
 
 * [Actian Data Intelligence Platform](https://www.actian.com/data-intelligence/platform/) - A cloud-native, AI-ready solution that helps organizations discover, understand, trust, and activate their enterprise data assets at scale through intelligent metadata, governance, cataloging, and data marketplace capabilities.
+* [Client First Technologies](https://cftechnologiesllc.com/) - Technology solutions firm specializing in data analytics, digital solutions, enterprise IT, and healthcare optimization. Supports ODCS through [pql-test](https://pypi.org/project/pql-test/), an open-source command-line DAX test runner for Power BI semantic models.
 * [Collate](https://docs.getcollate.io/api-reference/data-contracts/odcs#import-from-odcs) - Managed cloud service built on the open-source [OpenMetadata](https://docs.open-metadata.org/latest/api-reference/data-contracts/odcs#import-from-odcs) platform for unified metadata management, data discovery, observability, and governance.
 * [CsvPath Framework](https://www.csvpath.org) - Open-source Edge Data Governance enterprise ingestion point data firewall supporting ODCS as a core data validation language
 * [Databricks Ontos](https://marketplace.databricks.com/details/8c582cfa-4c6b-4fdc-93a2-f63b35d93906/Databricks_Ontos) - Governance and metadata management application using ODCS and ODPS as the core standards for data contracts and data products
@@ -32,6 +33,7 @@ A non-exhaustive, alphabetical list of organizations offering solutions natively
 * [Open Data Contract Standard (Python)](https://pypi.org/project/open-data-contract-standard/) - Python package to read and write YAML files using the Open Data Contract Standard.
 * [Open Data Contract Standard (Excel Template)](https://github.com/datacontract/open-data-contract-standard-excel-template) - Excel Template for the Open Data Contract Standard.
 * [OpenDQV Cloud](https://opendqv.com) - Managed write-time validation: checks each record against a data contract before it is written, with observation mode before enforcement and a hash-chained audit trail. Imports and exports ODCS v3.2.0. Built on the open-source [OpenDQV Core](https://github.com/OpenDQV/OpenDQV) (MIT).
+* [pql-test](https://pypi.org/project/pql-test/) - Open-source Python CLI for discovering and running DAX tests in Power BI PBIP semantic models via XMLA, with support for ODCS data contract linting, coverage, generation, and trace workflows.
 * [vowl](https://github.com/govtech-data-practice/vowl) - Python validation engine for ODCS data contracts with auto-generated checks, server-side SQL execution via Ibis, and cross-database validation.
 * [Witboost](https://witboost.com) - Support ODCS as a data contract definition through [open source template](https://github.com/agile-lab-dev/witboost-bitol-data-contract-template).
 
