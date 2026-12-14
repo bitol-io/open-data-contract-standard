@@ -9,7 +9,7 @@ YELLOW='\033[1;33m'
 NC='\033[0m'
 
 script_dir=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
-json_schema_version=${JSON_SCHEMA_VERSION:-v3.2.0}
+json_schema_version=${JSON_SCHEMA_VERSION:-v3.3.0-dev}
 num_failed_validation=0
 
 echo "Checking if $json_schema_version JSON schema is valid"
