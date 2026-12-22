@@ -122,3 +122,36 @@ When a new minor version of ODCS ships, open a PR against SchemaStore updating t
 ```
 
 Reference `odcs-json-schema-vX.Y.Z.json` (rolling minor latest) in SchemaStore — not the dated snapshots — so users transparently benefit from in-line bug fixes.
+
+## Visual Studio Code Integration
+
+1. Within Visual Studio Code install the YAML extension from Red Hat.
+
+   <img src="images/VSCodeJSON_01_YAML_Extension.png" alt="Red Hat YAML extension" width="50%">
+
+2. Go to the settings tab of the YAML extension via the gear wheel and the 'Settings' menu point.
+
+   <img src="images/VSCodeJSON_02_Settings_Menupoint.png" alt="Red Hat YAML extension - MenuSettings" width="50%">
+   
+3. Scroll down to 'Yaml: Schemas' and click on 'Edit in settings.json'.
+
+   <img src="images/VSCodeJSON_03_Settings_YAML_before.png" alt="Settings tab_before" width="75%">
+  
+5. Within the 'settings.json' add this line into the 'yaml.schemas' object to point to the latest version of the json:
+
+   ```json
+   "yaml.schemas": {
+               "https://raw.githubusercontent.com/bitol-io/open-data-contract-standard/main/schema/odcs-json-schema-latest.json": "*.odcs.yaml"
+       },
+   ```
+   Note that the URL must point to the raw version of the file within GitHub.
+  
+   Alternatively you can link to a specific version of the json or store the desired json file locally and use the corresponding filepath instead of the URL.
+
+6. Save the changes to the 'settings.json'. In the settings tab in the section 'Yaml: Schemas' you should see the file binding now.
+
+   <img src="images/VSCodeJSON_05_Settings_YAML_after.png" alt="Settings tab_after" width="50%">
+  
+7. Open an ODCS YAML file. If everything works correctly the active schema valdiation is displayed in the status bar on the right hand side.
+
+   <img src="images/VSCodeJSON_06_Statusbar.png" alt="VSC_Statusbar" width="25%">
