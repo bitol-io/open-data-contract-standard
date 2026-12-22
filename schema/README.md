@@ -135,7 +135,7 @@ Reference `odcs-json-schema-vX.Y.Z.json` (rolling minor latest) in SchemaStore â
    
 3. Scroll down to 'Yaml: Schemas' and click on 'Edit in settings.json'.
 
-   <img src="images/VSCodeJSON_03_Settings_YAML_before.png" alt="Settings tab_before" width="75%">
+   <img src="images/VSCodeJSON_03_Settings_YAML_before.png" alt="Settings tab_before" width="90%">
   
 5. Within the 'settings.json' add this line into the 'yaml.schemas' object to point to the latest version of the json:
 
@@ -150,7 +150,7 @@ Reference `odcs-json-schema-vX.Y.Z.json` (rolling minor latest) in SchemaStore â
 
 6. Save the changes to the 'settings.json'. In the settings tab in the section 'Yaml: Schemas' you should see the file binding now.
 
-   <img src="images/VSCodeJSON_05_Settings_YAML_after.png" alt="Settings tab_after" width="50%">
+   <img src="images/VSCodeJSON_05_Settings_YAML_after.png" alt="Settings tab_after" width="90%">
   
 7. Open an ODCS YAML file. If everything works correctly the active schema valdiation is displayed in the status bar on the right hand side.
 
