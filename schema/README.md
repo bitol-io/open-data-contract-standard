@@ -146,7 +146,7 @@ Reference `odcs-json-schema-vX.Y.Z.json` (rolling minor latest) in SchemaStore â
    ```
    Note that the URL must point to the raw version of the file within GitHub.
   
-   Alternatively you can link to a specific version of the json or store the desired json file locally and use the corresponding filepath instead of the URL.
+   Alternatively you can link to a specific version of the json or store the desired json file locally and use the corresponding filepath instead of the URL. For more details about these and more options visit https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml#associating-schemas.
 
 6. Save the changes to the 'settings.json'. In the settings tab in the section 'Yaml: Schemas' you should see the file binding now.
 
