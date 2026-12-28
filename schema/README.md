@@ -125,19 +125,35 @@ Reference `odcs-json-schema-vX.Y.Z.json` (rolling minor latest) in SchemaStore â
 
 ## Visual Studio Code Integration
 
-1. Within Visual Studio Code install the YAML extension from Red Hat.
+The following steps serve as an example how to employ the validation JSONs within a local IDE.
+
+Different options are explained. In any case within Visual Studio Code the YAML extension from Red Hat must be installed.
 
    <img src="images/VSCodeJSON_01_YAML_Extension.png" alt="Red Hat YAML extension" width="50%">
 
-2. Go to the settings tab of the YAML extension via the gear wheel and the 'Settings' menu point.
+Go to the settings tab of the YAML extension via the gear wheel and the 'Settings' menu point.
 
    <img src="images/VSCodeJSON_02_Settings_Menupoint.png" alt="Red Hat YAML extension - MenuSettings" width="50%">
+
+### Option #1: Enable JSON Schema Store
+
+1. Scroll down to 'Yaml > Schema Store: Enable' and activate the checkbox.
+
+2. If not already present put this URL https://www.schemastore.org/api/json/catalog.json into the field 'Yaml > Schema Store: Url'
+
+3.  Open an ODCS YAML file. If everything works correctly the active schema valdiation is displayed in the status bar on the right hand side.
+
+   <img src="images/VSCodeJSON_06_Statusbar.png" alt="VSC_Statusbar" width="25%">
+
+4. The lastest version of the schema is used by default. If you want to point to a specific version you must click on the entry in the status bar. This will bring up the dropdown menu at the top. Hovering to the right hand side and clicking on the item will allow you to select it.
+
+### Option #2: Use Yaml: Schemas
    
-3. Scroll down to 'Yaml: Schemas' and click on 'Edit in settings.json'.
+1. Scroll down to 'Yaml: Schemas' and click on 'Edit in settings.json'.
 
    <img src="images/VSCodeJSON_03_Settings_YAML_before.png" alt="Settings tab_before" width="90%">
   
-5. Within the 'settings.json' add this line into the 'yaml.schemas' object to point to the latest version of the json:
+2. Within the 'settings.json' add this line into the 'yaml.schemas' object to point to the latest version of the json:
 
    ```json
    "yaml.schemas": {
@@ -148,10 +164,10 @@ Reference `odcs-json-schema-vX.Y.Z.json` (rolling minor latest) in SchemaStore â
   
    Alternatively you can link to a specific version of the json or store the desired json file locally and use the corresponding filepath instead of the URL. For more details about these and more options visit https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml#associating-schemas.
 
-6. Save the changes to the 'settings.json'. In the settings tab in the section 'Yaml: Schemas' you should see the file binding now.
+3. Save the changes to the 'settings.json'. In the settings tab in the section 'Yaml: Schemas' you should see the file binding now.
 
    <img src="images/VSCodeJSON_05_Settings_YAML_after.png" alt="Settings tab_after" width="90%">
   
-7. Open an ODCS YAML file. If everything works correctly the active schema valdiation is displayed in the status bar on the right hand side.
+4. Open an ODCS YAML file. If everything works correctly the active schema valdiation is displayed in the status bar on the right hand side.
 
    <img src="images/VSCodeJSON_06_Statusbar.png" alt="VSC_Statusbar" width="25%">
