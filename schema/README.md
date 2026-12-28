@@ -11,7 +11,7 @@ If you want files to be auto-detected as ODCS, name them with the `.odcs.yaml` e
 
 ## File-naming policy
 
-Three flavours of files coexist in this folder:
+Four flavours of files coexist in this folder:
 
 ### 1. `odcs-json-schema-latest.json` — bleeding edge
 
@@ -60,6 +60,17 @@ The retention rule:
 3. The rolling `odcs-json-schema-vX.Y.Z.json` file itself is never deleted.
 
 Rationale: post-release snapshots are the only way to recover the exact state of a "silent fix" iteration after the rolling file moves on.
+
+### 4. `odcs-json-schema-vX.Y.Z-dev.json` — next release, in development
+
+The schema of the **next planned release**, while it is being built. ODCS releases twice a year, in March and September, with minor versions only. Approved RFCs are merged into `dev` as they are validated, and their schema changes land in this file. `latest` is kept byte-identical to it.
+
+- It starts as a copy of the current production schema, and changes only when an RFC is approved. Until then, `vX.Y.Z-dev` equals the current release.
+- It may change at any time, like `latest`. Do not pin it in production.
+- At release, the file is renamed to `odcs-json-schema-vX.Y.Z.json` and the `-dev` suffix is dropped. The dated snapshot rules above then apply, including pruning of pre-release snapshots.
+- If a release has no approved change, the version number does not change and no `-dev` file exists.
+
+Currently: `odcs-json-schema-v3.3.0-dev.json` (target: March 2027).
 
 ## Recommended consumption
 

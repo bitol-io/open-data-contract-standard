@@ -16,7 +16,7 @@ NC='\033[0m'
 
 script_dir=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
 schema_dir="${script_dir}/../../schema"
-json_schema_version=${JSON_SCHEMA_VERSION:-v3.2.0}
+json_schema_version=${JSON_SCHEMA_VERSION:-v3.3.0-dev}
 
 latest="${schema_dir}/odcs-json-schema-latest.json"
 versioned="${schema_dir}/odcs-json-schema-${json_schema_version}.json"
