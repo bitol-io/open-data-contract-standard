@@ -56,7 +56,7 @@ A data contract defines the agreement between a data producer and consumers. A d
 JSON Schema for ODCS can be found [here](https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-latest.json). You can import this schema into your IDE for validation of your YAML files. Links below show how you can import the schema:
 
 - [IntelliJ](https://www.jetbrains.com/help/idea/json.html#ws_json_schema_add_custom)
-- [VS Code](https://code.visualstudio.com/docs/languages/json#_json-schemas-and-settings)
+- [VS Code](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml#associating-schemas) or [ODCS JSON Schema - Versioning](schema/README.md#visual-studio-code-integration)
 
 ## Articles and Other Resources
 Check out the [resources](./resources.md) page.
