@@ -122,3 +122,61 @@ When a new minor version of ODCS ships, open a PR against SchemaStore updating t
 ```
 
 Reference `odcs-json-schema-vX.Y.Z.json` (rolling minor latest) in SchemaStore — not the dated snapshots — so users transparently benefit from in-line bug fixes.
+
+## Visual Studio Code Integration
+
+The official documentation can be found [here](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml#associating-schemas). For the modeline and inline mechanism see that ressource. In the following the two options based on file name pattern bindings are explained.
+
+The instructions below have those people in mind who are not familiar with schema validation mechanisms yet. Though the instructions are for Visual Studio Code incorporating validation JSONs within other IDEs or editors, which have a schema validation capability at all, should work in a similar sense. 
+
+For Visual Studio Code the YAML extension from Red Hat must be installed in any case.
+
+   <img src="images/VSCodeJSON_01_YAML_Extension.png" alt="Red Hat YAML extension" width="50%">
+
+Then go to the settings tab of the YAML extension via the gear wheel and the 'Settings' menu point.
+
+   <img src="images/VSCodeJSON_02_Settings_Menupoint.png" alt="Red Hat YAML extension - MenuSettings" width="50%">
+
+
+
+### Option #1: Enable JSON Schema Store
+
+1. Scroll down to 'Yaml > Schema Store: Enable' and activate the checkbox. If not already present put this URL https://www.schemastore.org/api/json/catalog.json into the field 'Yaml > Schema Store: Url'
+
+   <img src="images/VSCodeJSON_03a_Settings_YAML_schemaStore01.png" alt="YAML settings schema store" width="50%"> 
+
+2.  Open an ODCS YAML file. If everything works correctly the active schema valdiation is displayed in the status bar on the right hand side.
+
+    <img src="images/VSCodeJSON_06_Statusbar.png" alt="VSC Statusbar" width="25%">
+3. The lastest version of the schema is used by default. If you want to point to a specific version you must click on the entry in the status bar (see point 4). This will bring up a dropdown menu at the top. Within the dropdown click on the icon on the right hand side.
+
+   <img src="images/VSCodeJSON_03a_Settings_YAML_schemaStore02.png" alt="Schema store - Schema selection step 1" width="50%"> 
+    
+4.   This will bring up a list which allows you to select a specific version.
+
+     <img src="images/VSCodeJSON_03a_Settings_YAML_schemaStore03.png" alt="Schema store - Schema selection step 2" width="50%"> 
+
+### Option #2: Use Yaml Schemas
+   
+1. Scroll down to 'Yaml: Schemas' and click on 'Edit in settings.json'.
+
+   <img src="images/VSCodeJSON_03_Settings_YAML_before.png" alt="Settings tab_before" width="90%">
+  
+2. Within the 'settings.json' add this line into the 'yaml.schemas' object to point to the latest version of the json:
+
+   ```json
+   "yaml.schemas": {
+               "https://raw.githubusercontent.com/bitol-io/open-data-contract-standard/main/schema/odcs-json-schema-latest.json": "*.odcs.yaml"
+       },
+   ```
+   Note that the URL must point to the raw version of the file within GitHub.
+  
+   Alternatively you can link to a specific version of the json or store the desired json file locally and use the corresponding filepath instead of the URL. For more details about these and more options visit the [official documentation](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml#associating-schemas).
+
+3. Save the changes to the 'settings.json'. In the settings tab in the section 'Yaml: Schemas' you should see the file binding now.
+
+   <img src="images/VSCodeJSON_05_Settings_YAML_after.png" alt="Settings tab_after" width="90%">
+  
+4. Open an ODCS YAML file. If everything works correctly the active schema valdiation is displayed in the status bar on the right hand side.
+
+   <img src="images/VSCodeJSON_06_Statusbar.png" alt="VSC_Statusbar" width="25%">
